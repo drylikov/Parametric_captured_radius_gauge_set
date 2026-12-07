@@ -20,7 +20,6 @@
 
 
 
-
 include <BOSL2/std.scad>
 
 // render the outer case
